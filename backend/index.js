@@ -1,10 +1,12 @@
+//importacion de librerias
 const express = require('express');
 const cors = require('cors');
 const mysql = require('mysql2');
 
-// 👉 Importamos Mercado Pago con la nueva sintaxis
+// Importamos Mercado Pago 
 const { MercadoPagoConfig, Preference } = require('mercadopago');
 
+//configuracion inicial del servidor
 const app = express();
 app.use(cors());
 app.use(express.json());
@@ -14,7 +16,7 @@ const db = mysql.createConnection({
   host: 'localhost',
   user: 'root',
   password: '',   // si tenés contraseña en MySQL ponela acá
-  database: 'proyecto_crud'
+  database: 'phanto-relojes'
 });
 
 db.connect(err => {

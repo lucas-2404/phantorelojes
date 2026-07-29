@@ -1,0 +1,28 @@
+{
+  "name": "proyecto-programacion",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lucas-2404/phantorelojes.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/lucas-2404/phantorelojes/issues"
+  },
+  "homepage": "https://github.com/lucas-2404/phantorelojes#readme",
+  "dependencies": {
+    "bootstrap": "^5.3.8",
+    "express": "^5.2.1",
+    "mysql": "^2.18.1",
+    "react": "^19.2.7",
+    "react-dom": "^19.2.7"
+  }
+}
